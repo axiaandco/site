@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══ SEO PRIMARY ═══ -->
+  <title>Axia & Co | Growth Partner — Crecimiento Digital para Pymes</title>
+  <meta name="description" content="Axia & Co es tu Growth Partner: estrategia digital, clones de IA, desarrollo web, RRSS y campañas de pago orientadas a resultados reales. Nacidos en TeamLabs. Diagnóstico gratuito." />
+  <meta name="keywords" content="growth partner, marketing digital pymes, agencia digital, clones IA, desarrollo web wordpress, estrategia crecimiento, TeamLabs" />
+  <meta name="author" content="Axia & Co" />
+  <link rel="canonical" href="https://axia.co/" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- ═══ OPEN GRAPH ═══ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://axia.co/" />
+  <meta property="og:title" content="Axia & Co | Growth Partner — Crecimiento Digital para Pymes" />
+  <meta property="og:description" content="No somos una agencia. Somos tu socio de crecimiento: datos reales, resultados medibles y estrategia digital que mueve el marcador." />
+  <meta property="og:image" content="https://axia.co/og-image.jpg" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="Axia & Co" />
+
+  <!-- ═══ TWITTER CARD ═══ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@axiaandco" />
+  <meta name="twitter:title" content="Axia & Co | Growth Partner" />
+  <meta name="twitter:description" content="No somos una agencia. Somos tu socio de crecimiento: datos reales, resultados medibles y estrategia que mueve el marcador." />
+  <meta name="twitter:image" content="https://axia.co/og-image.jpg" />
+
+  <!-- ═══ FAVICON ═══ -->
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+
+  <!-- ═══ SCHEMA.ORG JSON-LD ═══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Axia & Co",
+    "url": "https://axia.co",
+    "logo": "https://axia.co/logo.png",
+    "description": "Growth Partner especializado en crecimiento digital para pymes. Estrategia, web, RRSS, publicidad y clones de IA.",
+    "email": "hola@axia.co",
+    "foundingLocation": {
+      "@type": "Place",
+      "name": "TeamLabs, España"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/company/axiaandco",
+      "https://www.instagram.com/axiaandco"
+    ],
+    "service": [
+      { "@type": "Service", "name": "Clones de IA" },
+      { "@type": "Service", "name": "Desarrollo Web WordPress y código" },
+      { "@type": "Service", "name": "Gestión de Redes Sociales" },
+      { "@type": "Service", "name": "Publicidad Digital Meta y Google Ads" },
+      { "@type": "Service", "name": "Estrategia de Crecimiento" }
+    ]
+  }
+  </script>
+
+  <!-- ═══ PRELOAD CRÍTICO ═══ -->
+  <link rel="preload" href="logo.png" as="image" />
+
+  <!-- ═══ FUENTE ═══ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #08091A;
+      --bg2:     #0D0E26;
+      --bg3:     #111230;
+      --txt:     #EFEFEF;
+      --txt2:    #5A5B7A;
+      --txt3:    #2E2F4A;
+      --blue:    #5162E8;
+      --blue2:   #6B7CF0;
+      --blue-dim: rgba(81,98,232,.12);
+      --border:  rgba(255,255,255,0.07);
+      --font:    'Inter', sans-serif;
+    }
+
+    html { background: var(--bg); color: var(--txt); font-family: var(--font); scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--txt);
+      font-family: var(--font);
+      font-weight: 300;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+    button { font-family: var(--font); cursor: pointer; border: none; background: none; }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed; top: 0; left: 0; width: 100%; z-index: 100;
+      padding: 1.2rem 4rem;
+      display: flex; align-items: center; justify-content: space-between;
+      transition: background .4s ease, border-color .4s ease;
+      border-bottom: 1px solid transparent;
+    }
+    nav.stuck {
+      background: rgba(8,9,26,.94);
+      backdrop-filter: blur(24px);
+      border-color: var(--border);
+    }
+    .nav-logo img { height: 36px; width: auto; display: block; }
+    .nav-links { display: flex; gap: 3rem; list-style: none; }
+    .nav-links a {
+      font-size: .7rem; font-weight: 400; letter-spacing: .1em;
+      text-transform: uppercase; color: var(--txt2); transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--txt); }
+    .nav-cta {
+      font-size: .7rem; font-weight: 600; letter-spacing: .1em;
+      text-transform: uppercase; color: #fff;
+      background: var(--blue); padding: .65rem 1.5rem;
+      transition: opacity .2s, transform .15s;
+    }
+    .nav-cta:hover { opacity: .88; transform: translateY(-1px); }
+
+    /* ─── HERO ─── */
+    .hero {
+      min-height: 100dvh; padding: 0 4rem;
+      display: flex; flex-direction: column;
+      justify-content: flex-end; padding-bottom: 5rem;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; top: 20%; left: 30%;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(81,98,232,.18) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-eyebrow {
+      display: flex; align-items: center; gap: 1rem; margin-bottom: 2.5rem;
+    }
+    .hero-eyebrow-tag {
+      font-size: .62rem; font-weight: 500; letter-spacing: .22em;
+      text-transform: uppercase; color: var(--blue2);
+      border: 1px solid rgba(81,98,232,.3); padding: .4rem .9rem;
+    }
+    .hero-eyebrow-line { flex: 1; max-width: 80px; height: 1px; background: rgba(81,98,232,.25); }
+    .hero-h1 {
+      font-size: clamp(5rem, 12vw, 12rem); font-weight: 900;
+      line-height: .88; letter-spacing: -.04em; text-transform: uppercase; margin-bottom: 4rem;
+    }
+    .hero-h1 .thin { font-weight: 100; color: var(--txt2); display: block; }
+    .hero-h1 .accent { color: var(--blue); }
+    .hero-bottom {
+      display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4rem;
+      padding-top: 3rem; border-top: 1px solid var(--border);
+    }
+    .hero-desc { font-size: .88rem; color: var(--txt2); line-height: 1.8; max-width: 32ch; }
+    .hero-stats { display: flex; gap: 3rem; align-items: flex-start; }
+    .hero-stat-val { font-size: 2.4rem; font-weight: 200; letter-spacing: -.03em; line-height: 1; }
+    .hero-stat-lbl { font-size: .6rem; letter-spacing: .18em; text-transform: uppercase; color: var(--txt2); margin-top: .4rem; }
+    .hero-cta-wrap { display: flex; flex-direction: column; align-items: flex-end; justify-content: flex-end; gap: 1rem; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: .75rem;
+      background: var(--blue); color: #fff;
+      font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+      padding: 1.1rem 2.2rem; transition: opacity .2s, transform .15s;
+    }
+    .btn-primary:hover { opacity: .88; transform: translateY(-2px); }
+    .btn-primary svg { transition: transform .2s; }
+    .btn-primary:hover svg { transform: translateX(4px); }
+    .btn-ghost { font-size: .65rem; letter-spacing: .14em; text-transform: uppercase; color: var(--txt2); transition: color .2s; }
+    .btn-ghost:hover { color: var(--txt); }
+    .scroll-hint {
+      position: absolute; bottom: 5rem; right: 4rem;
+      display: flex; flex-direction: column; align-items: center; gap: .6rem;
+    }
+    .scroll-hint-text { font-size: .55rem; letter-spacing: .25em; text-transform: uppercase; color: var(--txt3); writing-mode: vertical-rl; }
+    .scroll-hint-bar { width: 1px; height: 50px; background: var(--txt3); position: relative; overflow: hidden; }
+    .scroll-hint-bar::after {
+      content: ''; position: absolute; top: -100%; left: 0; width: 100%; height: 100%;
+      background: var(--blue); animation: slideDown 1.8s ease-in-out infinite;
+    }
+    @keyframes slideDown { 0%{top:-100%} 100%{top:100%} }
+
+    /* ─── MARQUEE ─── */
+    .marquee-wrap {
+      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+      padding: 1.1rem 0; overflow: hidden; background: var(--bg2);
+    }
+    .marquee-track {
+      display: flex; gap: 3.5rem; white-space: nowrap;
+      animation: marquee 40s linear infinite;
+      font-size: .62rem; letter-spacing: .2em; text-transform: uppercase; color: var(--txt2);
+    }
+    .marquee-track .sep { color: var(--blue); }
+    @keyframes marquee { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+
+    /* ─── SECTION BASE ─── */
+    .section { padding: 8rem 4rem; }
+    .section-header {
+      display: flex; align-items: flex-start; justify-content: space-between;
+      gap: 4rem; margin-bottom: 5rem;
+    }
+    .section-num { font-size: .65rem; font-weight: 600; letter-spacing: .2em; color: var(--txt3); margin-bottom: 1.5rem; }
+    .section-h2 {
+      font-size: clamp(2.5rem, 5vw, 4.5rem); font-weight: 800;
+      letter-spacing: -.03em; line-height: .95; text-transform: uppercase;
+    }
+    .section-h2 .light { font-weight: 100; color: var(--txt2); }
+    .section-subtitle { font-size: .88rem; color: var(--txt2); line-height: 1.75; max-width: 34ch; padding-top: .5rem; }
+
+    /* ─── CONTRASTE INTERACTIVO ─── */
+    .contrast-section { background: var(--bg2); }
+    .contrast-tabs {
+      display: flex; gap: 0; margin-bottom: 3rem;
+      border: 1px solid var(--border);
+      width: fit-content;
+    }
+    .contrast-tab {
+      font-size: .68rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;
+      padding: .85rem 2rem; color: var(--txt2); cursor: pointer;
+      transition: color .25s, background .25s; position: relative;
+    }
+    .contrast-tab.active { color: var(--txt); background: var(--blue-dim); }
+    .contrast-tab.active::after {
+      content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 2px;
+      background: var(--blue);
+    }
+    .contrast-panels { position: relative; }
+    .contrast-panel { display: none; }
+    .contrast-panel.active { display: block; }
+    .contrast-list-new { list-style: none; }
+    .contrast-row {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1px;
+      background: var(--border); margin-bottom: 1px;
+      cursor: pointer;
+    }
+    .contrast-row:hover .contrast-cell { background: #13142e; }
+    .contrast-cell {
+      background: var(--bg2); padding: 1.6rem 2rem;
+      display: flex; align-items: flex-start; gap: 1.2rem;
+      transition: background .2s;
+    }
+    .contrast-cell-icon {
+      width: 20px; height: 20px; flex-shrink: 0; margin-top: 2px;
+    }
+    .contrast-cell-text { font-size: .82rem; color: var(--txt2); line-height: 1.55; }
+    .contrast-cell.bad .contrast-cell-text { color: #3d3d5a; }
+    .contrast-cell.good .contrast-cell-text { color: var(--txt); }
+    .contrast-header-row {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border);
+      margin-bottom: 1px;
+    }
+    .contrast-header-cell {
+      background: var(--bg3); padding: 1rem 2rem;
+      font-size: .62rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase;
+      display: flex; align-items: center; gap: .6rem;
+    }
+    .contrast-header-cell .dot { width: 6px; height: 6px; border-radius: 50%; }
+
+    /* Compare toggle switch */
+    .contrast-toggle-wrap {
+      display: flex; align-items: center; gap: 1rem; margin-bottom: 2.5rem;
+    }
+    .contrast-toggle-label { font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--txt2); }
+    .contrast-toggle-label.active { color: var(--txt); font-weight: 600; }
+    .toggle-switch {
+      width: 48px; height: 26px; background: var(--blue-dim);
+      border: 1px solid rgba(81,98,232,.3); border-radius: 13px;
+      position: relative; cursor: pointer; transition: background .25s;
+    }
+    .toggle-switch.on { background: var(--blue); border-color: var(--blue); }
+    .toggle-knob {
+      position: absolute; top: 3px; left: 3px;
+      width: 18px; height: 18px; border-radius: 50%;
+      background: #fff; transition: transform .25s ease;
+    }
+    .toggle-switch.on .toggle-knob { transform: translateX(22px); }
+
+    /* ─── SERVICIOS ─── */
+    .services-list { list-style: none; }
+    .service-item {
+      display: grid; grid-template-columns: 80px 1fr 1fr auto;
+      align-items: start; gap: 3rem; padding: 2.5rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .service-item:first-child { border-top: 1px solid var(--border); }
+    .service-num { font-size: .65rem; font-weight: 500; letter-spacing: .2em; color: var(--txt3); padding-top: .3rem; }
+    .service-name { font-size: 1.5rem; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; padding-top: .2rem; }
+    .service-desc { font-size: .82rem; color: var(--txt2); line-height: 1.7; max-width: 40ch; }
+    .service-tag {
+      font-size: .6rem; font-weight: 600; letter-spacing: .15em; text-transform: uppercase;
+      color: var(--blue2); border: 1px solid rgba(81,98,232,.25); padding: .35rem .75rem;
+      align-self: flex-start; white-space: nowrap;
+    }
+    .service-pills { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; }
+    .service-pill {
+      font-size: .58rem; letter-spacing: .1em; text-transform: uppercase;
+      color: var(--txt3); border: 1px solid var(--txt3); padding: .2rem .6rem;
+    }
+
+    /* ─── PARA QUIÉN ─── */
+    .for-whom-section { background: var(--bg2); }
+
+    /* Título a ancho completo */
+    .fw-title-wrap {
+      display: flex; justify-content: space-between; align-items: flex-end;
+      gap: 2rem; margin-bottom: 5rem; padding-bottom: 4rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .fw-title-left {
+      font-size: clamp(3rem, 6.5vw, 7rem); font-weight: 900;
+      letter-spacing: -.045em; line-height: .88; text-transform: uppercase;
+    }
+    .fw-title-right {
+      font-size: clamp(3rem, 6.5vw, 7rem); font-weight: 100;
+      letter-spacing: -.045em; line-height: .88; text-transform: uppercase;
+      color: var(--txt2); text-align: right; flex-shrink: 0;
+    }
+    .fw-title-right .blue { color: var(--blue2); font-weight: 800; }
+    .fw-subtitle {
+      font-size: .8rem; color: var(--txt2); letter-spacing: .06em; margin-bottom: 3rem;
+      display: flex; align-items: center; gap: 1rem;
+    }
+    .fw-subtitle::before { content: ''; display: block; width: 2rem; height: 1px; background: var(--txt3); }
+
+    /* Contador */
+    .diagnosis-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 2rem;
+    }
+    .diagnosis-counter-wrap {
+      display: flex; align-items: center; gap: 1.2rem;
+    }
+    .diagnosis-count-text {
+      font-size: .65rem; font-weight: 500; letter-spacing: .18em;
+      text-transform: uppercase; color: var(--txt2);
+    }
+    .diagnosis-dots { display: flex; gap: .35rem; }
+    .diagnosis-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      border: 1px solid var(--txt3); transition: background .3s, border-color .3s;
+    }
+    .diagnosis-dot.active { background: var(--blue); border-color: var(--blue); }
+    .diagnosis-hint {
+      font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; color: var(--txt3);
+    }
+
+    /* Cards de síntomas */
+    .symptoms-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+      background: var(--border); border: 1px solid var(--border); margin-bottom: 2rem;
+    }
+    .symptom-card {
+      background: var(--bg2); padding: 2.5rem;
+      cursor: pointer; position: relative; overflow: hidden;
+      transition: background .2s;
+      user-select: none;
+    }
+    .symptom-card::after {
+      content: ''; position: absolute; inset: 0;
+      border: 2px solid transparent; pointer-events: none;
+      transition: border-color .25s;
+    }
+    .symptom-card:hover { background: var(--bg3); }
+    .symptom-card.selected { background: rgba(81,98,232,.06); }
+    .symptom-card.selected::after { border-color: var(--blue); }
+    .symptom-card-top {
+      display: flex; align-items: flex-start; justify-content: space-between;
+      margin-bottom: 1.2rem;
+    }
+    .symptom-num {
+      font-size: .6rem; font-weight: 700; letter-spacing: .2em;
+      color: var(--txt3); transition: color .25s;
+    }
+    .symptom-card.selected .symptom-num { color: var(--blue2); }
+    .symptom-check {
+      width: 18px; height: 18px; border: 1px solid var(--txt3); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      transition: background .25s, border-color .25s; flex-shrink: 0;
+    }
+    .symptom-check svg { opacity: 0; transition: opacity .2s; }
+    .symptom-card.selected .symptom-check {
+      background: var(--blue); border-color: var(--blue);
+    }
+    .symptom-card.selected .symptom-check svg { opacity: 1; }
+    .symptom-title {
+      font-size: .95rem; font-weight: 700; margin-bottom: .7rem;
+      letter-spacing: -.01em; transition: color .25s;
+    }
+    .symptom-card.selected .symptom-title { color: var(--txt); }
+    .symptom-desc { font-size: .78rem; color: var(--txt2); line-height: 1.7; }
+
+    /* CTA deslizante */
+    .diagnosis-cta {
+      overflow: hidden; max-height: 0;
+      transition: max-height .5s cubic-bezier(.4,0,.2,1), opacity .4s ease;
+      opacity: 0;
+    }
+    .diagnosis-cta.show { max-height: 160px; opacity: 1; }
+    .diagnosis-cta-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 2rem; padding: 2rem 2.5rem;
+      background: var(--blue); margin-bottom: 1px;
+    }
+    .dci-left {}
+    .dci-label {
+      font-size: .6rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase;
+      color: rgba(255,255,255,.6); margin-bottom: .4rem;
+    }
+    .dci-text { font-size: 1.05rem; font-weight: 700; color: #fff; }
+    .dci-text span { font-weight: 200; }
+    .dci-btn {
+      display: inline-flex; align-items: center; gap: .6rem; flex-shrink: 0;
+      background: #fff; color: var(--blue);
+      font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+      padding: .9rem 1.8rem; transition: opacity .2s; white-space: nowrap;
+    }
+    .dci-btn:hover { opacity: .88; }
+
+    /* Tags de sectores */
+    .sectors-tags-wrap { margin-top: 4rem; }
+    .sectors-tags-title { font-size: .65rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--txt3); margin-bottom: 1.5rem; }
+    .sectors-tags { display: flex; flex-wrap: wrap; gap: .6rem; }
+    .sector-tag {
+      font-size: .72rem; letter-spacing: .08em; text-transform: uppercase;
+      border: 1px solid var(--border); padding: .5rem 1.1rem; color: var(--txt2);
+      transition: border-color .2s, color .2s;
+    }
+    .sector-tag:hover { border-color: var(--blue); color: var(--txt); }
+
+    /* ─── BLOG ─── */
+    .blog-grid {
+      display: grid; grid-template-columns: 1.5fr 1fr; grid-template-rows: auto auto;
+      gap: 1px; background: var(--border); border: 1px solid var(--border);
+    }
+    .blog-card {
+      background: var(--bg); padding: 2.5rem; position: relative;
+      overflow: hidden; transition: background .25s;
+    }
+    .blog-card:hover { background: var(--bg2); }
+    .blog-card.featured { grid-row: span 2; padding: 3.5rem; display: flex; flex-direction: column; justify-content: flex-end; min-height: 480px; }
+    .blog-card.featured .blog-title { font-size: 1.7rem; }
+    .blog-cat { font-size: .58rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--blue2); margin-bottom: 1.2rem; }
+    .blog-title { font-size: 1rem; font-weight: 700; line-height: 1.3; letter-spacing: -.01em; margin-bottom: .9rem; }
+    .blog-excerpt { font-size: .78rem; color: var(--txt2); line-height: 1.65; margin-bottom: 1.5rem; }
+    .blog-meta { display: flex; align-items: center; justify-content: space-between; }
+    .blog-read { font-size: .62rem; color: var(--txt3); letter-spacing: .1em; text-transform: uppercase; }
+    .blog-link {
+      font-size: .65rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
+      color: var(--blue2); display: flex; align-items: center; gap: .4rem; transition: gap .2s;
+    }
+    .blog-link:hover { gap: .7rem; }
+    .blog-featured-bg { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 30%, rgba(8,9,26,.95) 100%); pointer-events: none; }
+    .blog-featured-img { position: absolute; inset: 0; background: linear-gradient(135deg, #0f1a4a 0%, #1a2580 50%, #2d1e8f 100%); opacity: .6; }
+
+    /* ─── FAQ ─── */
+    .faq-section { background: var(--bg2); }
+    .faq-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 8rem; }
+    .faq-left { position: sticky; top: 10rem; align-self: start; }
+    .faq-list { list-style: none; }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-item:first-child { border-top: 1px solid var(--border); }
+    .faq-q {
+      width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 2rem;
+      padding: 1.8rem 0; text-align: left; font-size: .9rem; font-weight: 500; color: var(--txt);
+      cursor: pointer; background: none; border: none; font-family: var(--font);
+    }
+    .faq-q-icon {
+      width: 22px; height: 22px; border: 1px solid var(--txt3); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      transition: border-color .2s, transform .3s; color: var(--txt2); font-size: 1rem; line-height: 1;
+    }
+    .faq-item.open .faq-q-icon { transform: rotate(45deg); border-color: var(--blue); color: var(--blue); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .4s ease; }
+    .faq-item.open .faq-a { max-height: 300px; }
+    .faq-a-inner { padding-bottom: 1.8rem; font-size: .82rem; color: var(--txt2); line-height: 1.8; max-width: 56ch; }
+
+    /* ─── CONTACTO ─── */
+    .contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 8rem; align-items: start; }
+    .contact-left .big-text {
+      font-size: clamp(3rem, 6vw, 6rem); font-weight: 900; letter-spacing: -.04em;
+      line-height: .9; text-transform: uppercase; margin-bottom: 3rem;
+    }
+    .contact-left .big-text .light { display: block; font-weight: 100; color: var(--txt2); }
+    .contact-left .big-text .blue { color: var(--blue2); }
+    .contact-perks { list-style: none; margin-bottom: 3rem; }
+    .contact-perk {
+      display: flex; align-items: flex-start; gap: 1rem; padding: 1rem 0;
+      border-bottom: 1px solid var(--border); font-size: .82rem; color: var(--txt2);
+    }
+    .contact-perk:first-child { border-top: 1px solid var(--border); }
+    .contact-perk .num { font-size: .6rem; font-weight: 700; letter-spacing: .1em; color: var(--blue2); padding-top: .2rem; }
+    .contact-note { font-size: .68rem; color: var(--txt3); letter-spacing: .08em; }
+    .form { display: flex; flex-direction: column; gap: 1.5rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .form-field { display: flex; flex-direction: column; gap: .5rem; }
+    .form-label { font-size: .6rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--txt3); }
+    .form-input, .form-textarea {
+      background: transparent; border: none; border-bottom: 1px solid var(--txt3);
+      padding: .8rem 0; font-size: .88rem; font-family: var(--font);
+      color: var(--txt); font-weight: 300; transition: border-color .2s; outline: none; width: 100%;
+    }
+    .form-input::placeholder, .form-textarea::placeholder { color: var(--txt3); }
+    .form-input:focus, .form-textarea:focus { border-color: var(--blue); }
+    .form-textarea { resize: none; }
+    .form-submit {
+      display: flex; align-items: center; justify-content: space-between;
+      background: var(--blue); color: #fff;
+      font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+      padding: 1.2rem 2rem; transition: opacity .2s; margin-top: .5rem;
+    }
+    .form-submit:hover { opacity: .88; }
+    .form-disclaimer { font-size: .65rem; color: var(--txt3); letter-spacing: .06em; }
+    .form-success { display: none; padding: 4rem 0; text-align: center; }
+    .form-success.show { display: block; }
+    .form-success-icon {
+      width: 48px; height: 48px; border: 1px solid var(--blue); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;
+    }
+    .form-success h4 { font-size: 1.1rem; font-weight: 700; margin-bottom: .5rem; }
+    .form-success p { font-size: .82rem; color: var(--txt2); }
+
+    /* ─── FOOTER ─── */
+    footer { padding: 4rem 4rem 2.5rem; border-top: 1px solid var(--border); }
+    .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 4rem; margin-bottom: 4rem; }
+    .footer-logo img { height: 32px; margin-bottom: 1rem; }
+    .footer-tagline { font-size: .8rem; color: var(--txt2); line-height: 1.7; max-width: 30ch; margin-bottom: 2rem; }
+    .footer-socials { display: flex; gap: .75rem; }
+    .footer-social {
+      width: 36px; height: 36px; border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--txt2); transition: border-color .2s, color .2s;
+    }
+    .footer-social:hover { border-color: var(--blue); color: var(--blue2); }
+    .footer-col-title { font-size: .6rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--txt3); margin-bottom: 1.5rem; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: .8rem; }
+    .footer-links a { font-size: .8rem; color: var(--txt2); transition: color .2s; }
+    .footer-links a:hover { color: var(--txt); }
+    .footer-bottom {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 2.5rem; border-top: 1px solid var(--border);
+    }
+    .footer-copy { font-size: .68rem; color: var(--txt3); letter-spacing: .06em; }
+    .footer-claim { font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--blue2); }
+
+    /* ─── SOBRE NOSOTROS ─── */
+    .about-section { background: var(--bg2); }
+    .about-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 8rem; align-items: start; }
+    .about-manifesto {
+      font-size: clamp(1.6rem, 3vw, 2.6rem); font-weight: 800;
+      letter-spacing: -.03em; line-height: 1.1; margin-bottom: 2.5rem;
+    }
+    .about-manifesto .accent { color: var(--blue2); }
+    .about-body { font-size: .88rem; color: var(--txt2); line-height: 1.85; }
+    .about-body p + p { margin-top: 1.2rem; }
+    .about-values { margin-top: 3.5rem; list-style: none; }
+    .about-value {
+      display: flex; align-items: flex-start; gap: 1.2rem;
+      padding: 1.2rem 0; border-bottom: 1px solid var(--border);
+    }
+    .about-value:first-child { border-top: 1px solid var(--border); }
+    .about-value-num { font-size: .6rem; font-weight: 700; letter-spacing: .15em; color: var(--blue2); padding-top: .3rem; flex-shrink: 0; }
+    .about-value-text strong { font-weight: 700; color: var(--txt); font-size: .85rem; display: block; margin-bottom: .25rem; }
+    .about-value-text span { font-size: .78rem; color: var(--txt2); line-height: 1.6; }
+    .about-teamlabs {
+      margin-top: 3rem; padding: 2rem; border: 1px solid rgba(81,98,232,.2);
+      background: var(--blue-dim);
+    }
+    .about-teamlabs-label { font-size: .58rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--blue2); margin-bottom: .75rem; }
+    .about-teamlabs p { font-size: .8rem; color: var(--txt2); line-height: 1.7; }
+    .about-right-img {
+      width: 100%; aspect-ratio: 4/5;
+      background: linear-gradient(160deg, #0f1a6e 0%, #1a1180 40%, #0d0e26 100%);
+      position: relative; overflow: hidden;
+    }
+    .about-right-img::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: repeating-linear-gradient(0deg, transparent, transparent 80px, rgba(81,98,232,.04) 80px, rgba(81,98,232,.04) 81px),
+                  repeating-linear-gradient(90deg, transparent, transparent 80px, rgba(81,98,232,.04) 80px, rgba(81,98,232,.04) 81px);
+    }
+    .about-big-word {
+      position: absolute; bottom: -1rem; right: -1rem;
+      font-size: 10rem; font-weight: 900; letter-spacing: -.05em;
+      color: rgba(81,98,232,.12); line-height: 1; user-select: none;
+      text-transform: uppercase;
+    }
+    .about-stat-overlay {
+      position: absolute; top: 2.5rem; left: 2.5rem;
+      display: flex; flex-direction: column; gap: 1.5rem;
+    }
+    .about-stat-box {
+      background: rgba(13,14,38,.85); border: 1px solid rgba(81,98,232,.2);
+      backdrop-filter: blur(10px); padding: 1.2rem 1.8rem;
+    }
+    .about-stat-box .val { font-size: 2.2rem; font-weight: 200; letter-spacing: -.04em; line-height: 1; }
+    .about-stat-box .lbl { font-size: .6rem; letter-spacing: .18em; text-transform: uppercase; color: var(--txt2); margin-top: .3rem; }
+
+    /* ─── COMPARATIVA ─── */
+    .compare-section { background: var(--bg); overflow: hidden; }
+
+    /* Cabecera de puntuación */
+    .compare-header {
+      display: grid; grid-template-columns: 1fr auto 1fr;
+      align-items: center; gap: 3rem;
+      padding-bottom: 5rem; margin-bottom: 5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .compare-side { display: flex; flex-direction: column; }
+    .compare-side.agency { align-items: flex-end; text-align: right; }
+    .compare-side.axia   { align-items: flex-start; }
+    .compare-entity {
+      font-size: .6rem; font-weight: 700; letter-spacing: .22em;
+      text-transform: uppercase; margin-bottom: .75rem;
+    }
+    .compare-side.agency .compare-entity { color: var(--txt3); }
+    .compare-side.axia   .compare-entity { color: var(--blue2); }
+    .compare-big-score {
+      font-size: clamp(5rem, 12vw, 10rem); font-weight: 900;
+      letter-spacing: -.05em; line-height: .85;
+      transition: all .1s;
+    }
+    .compare-side.agency .compare-big-score { color: var(--txt3); }
+    .compare-side.axia   .compare-big-score { color: var(--blue2); }
+    .compare-score-sub {
+      font-size: .68rem; color: var(--txt2); margin-top: .75rem; letter-spacing: .05em;
+    }
+    .compare-vs-wrap { text-align: center; }
+    .compare-vs {
+      font-size: .6rem; font-weight: 700; letter-spacing: .3em;
+      text-transform: uppercase; color: var(--txt3);
+      border: 1px solid var(--txt3); padding: .5rem .9rem;
+      display: inline-block;
+    }
+
+    /* Filas de barras face-off */
+    .compare-bars { }
+    .compare-bar-row {
+      display: grid; grid-template-columns: 1fr 220px 1fr;
+      align-items: center; gap: 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .compare-bar-row:first-child { border-top: 1px solid var(--border); }
+    .compare-bar-row:hover .compare-metric-label { color: var(--txt); }
+
+    /* Celda de la agencia (barra crece hacia la izquierda) */
+    .cbc-agency {
+      display: flex; align-items: center; justify-content: flex-end;
+      gap: 1rem; padding: 1.8rem 2rem 1.8rem 0;
+    }
+    .cbc-agency .bar-pct {
+      font-size: .72rem; font-weight: 600; color: var(--txt3);
+      min-width: 36px; text-align: right; flex-shrink: 0;
+    }
+    .cbc-agency .bar-track {
+      height: 6px; background: var(--bg2); flex: 1; max-width: 300px;
+      display: flex; justify-content: flex-end; overflow: hidden;
+    }
+    .cbc-agency .bar-fill {
+      height: 100%; background: var(--txt3); width: 0;
+      transition: width 1.1s cubic-bezier(.4,0,.2,1);
+    }
+
+    /* Etiqueta central */
+    .compare-metric-label {
+      text-align: center; font-size: .72rem; font-weight: 600;
+      letter-spacing: .08em; text-transform: uppercase;
+      color: var(--txt2); padding: 0 1.5rem;
+      transition: color .2s;
+    }
+
+    /* Celda de Axia (barra crece hacia la derecha) */
+    .cbc-axia {
+      display: flex; align-items: center; justify-content: flex-start;
+      gap: 1rem; padding: 1.8rem 0 1.8rem 2rem;
+    }
+    .cbc-axia .bar-track {
+      height: 6px; background: var(--bg2); flex: 1; max-width: 300px;
+      overflow: hidden;
+    }
+    .cbc-axia .bar-fill {
+      height: 100%; background: var(--blue); width: 0;
+      transition: width 1.1s cubic-bezier(.4,0,.2,1);
+      box-shadow: 0 0 12px rgba(81,98,232,.5);
+    }
+    .cbc-axia .bar-pct {
+      font-size: .72rem; font-weight: 700; color: var(--blue2);
+      min-width: 36px; flex-shrink: 0;
+    }
+
+    /* Animación al entrar en viewport */
+    .compare-bar-row.animated .cbc-agency .bar-fill { width: var(--agency-w); }
+    .compare-bar-row.animated .cbc-axia   .bar-fill { width: var(--axia-w);   }
+
+    /* ─── BLOG WITH IMAGES ─── */
+    .blog-img {
+      width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block;
+      filter: grayscale(20%); transition: filter .4s, transform .5s;
+    }
+    .blog-card:hover .blog-img { filter: grayscale(0%); transform: scale(1.03); }
+    .blog-img-wrap { overflow: hidden; }
+    .blog-card.featured .blog-img-wrap { position: absolute; inset: 0; }
+    .blog-card.featured .blog-img { width: 100%; height: 100%; aspect-ratio: unset; }
+
+    /* ─── SEO VISUALLY HIDDEN ─── */
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    /* ─── REVEAL ─── */
+    .rv { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+    .rv.visible { opacity: 1; transform: translateY(0); }
+
+    /* ─── MOBILE ─── */
+    @media (max-width: 900px) {
+      nav { padding: 1.2rem 1.5rem; }
+      .nav-links { display: none; }
+      .hero { padding: 0 1.5rem; padding-bottom: 4rem; }
+      .hero-bottom { grid-template-columns: 1fr; gap: 2rem; }
+      .hero-cta-wrap { align-items: flex-start; }
+      .section { padding: 5rem 1.5rem; }
+      .section-header { flex-direction: column; gap: 1.5rem; }
+      .contrast-header-row, .contrast-row { grid-template-columns: 1fr; }
+      .contrast-cell.bad { display: none; }
+      .service-item { grid-template-columns: 40px 1fr; gap: 1rem; }
+      .service-desc, .service-tag { display: none; }
+      .compare-header { grid-template-columns: 1fr auto 1fr; gap: 1rem; }
+      .compare-bar-row { grid-template-columns: 1fr 120px 1fr; }
+      .compare-metric-label { font-size: .62rem; padding: 0 .5rem; }
+      .fw-title-wrap { flex-direction: column; gap: 0; }
+      .fw-title-right { text-align: left; }
+      .symptoms-grid { grid-template-columns: 1fr; }
+      .diagnosis-cta-inner { flex-direction: column; align-items: flex-start; }
+      .dci-btn { width: 100%; justify-content: center; }
+      .about-layout { grid-template-columns: 1fr; gap: 3rem; }
+      .about-right-img { min-height: 280px; }
+      .blog-grid { grid-template-columns: 1fr; }
+      .blog-card.featured { grid-row: span 1; min-height: 360px; }
+      .faq-layout { grid-template-columns: 1fr; gap: 3rem; }
+      .faq-left { position: static; }
+      .contact-layout { grid-template-columns: 1fr; gap: 4rem; }
+      .footer-top { grid-template-columns: 1fr 1fr; gap: 3rem; }
+      .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+      .scroll-hint { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════ NAV ══════════ -->
+<nav id="nav">
+  <a href="#" class="nav-logo">
+    <img src="logo.png" alt="Axia & Co" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#para-quien">Para quién</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#contacto" class="nav-cta">Diagnóstico gratuito</a>
+</nav>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero" aria-label="Axia &amp; Co — Growth Partner digital para pymes">
+  <div class="hero-eyebrow rv">
+    <div class="hero-eyebrow-tag">Growth Partner · Nacidos en TeamLabs</div>
+    <div class="hero-eyebrow-line"></div>
+  </div>
+
+  <h1 class="hero-h1 rv" style="transition-delay:.1s">
+    <span class="thin">Tu negocio</span>
+    Crece<span class="accent">.</span><br>
+    <span class="thin">o muere.</span>
+  </h1>
+
+  <div class="hero-bottom rv" style="transition-delay:.2s">
+    <p class="hero-desc">
+      No somos una agencia que manda informes. Somos el socio que se implica en tu negocio,
+      analiza los datos y ejecuta lo que mueve el marcador.
+    </p>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-val">+40%</div>
+        <div class="hero-stat-lbl">ROI medio</div>
+      </div>
+      <div>
+        <div class="hero-stat-val">72h</div>
+        <div class="hero-stat-lbl">Para arrancar</div>
+      </div>
+      <div>
+        <div class="hero-stat-val">0</div>
+        <div class="hero-stat-lbl">Métricas de vanidad</div>
+      </div>
+    </div>
+    <div class="hero-cta-wrap">
+      <a href="#contacto" class="btn-primary">
+        Agenda tu diagnóstico
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#servicios" class="btn-ghost">Ver cómo trabajamos ↓</a>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <div class="scroll-hint-text">Scroll</div>
+    <div class="scroll-hint-bar"></div>
+  </div>
+</section>
+
+<!-- ══════════ MARQUEE ══════════ -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>El boca a boca no escala</span><span class="sep">—</span>
+    <span>Si no mides, no creces</span><span class="sep">—</span>
+    <span>Tu competidor sí está invirtiendo en datos</span><span class="sep">—</span>
+    <span>Las agencias cobran horas. Nosotros generamos resultados</span><span class="sep">—</span>
+    <span>El status quo es tu mayor enemigo</span><span class="sep">—</span>
+    <span>Crece o muere</span><span class="sep">—</span>
+    <span>ROI o no hay deal</span><span class="sep">—</span>
+    <span>Los datos no mienten, los informes sí</span><span class="sep">—</span>
+    <span>El boca a boca no escala</span><span class="sep">—</span>
+    <span>Si no mides, no creces</span><span class="sep">—</span>
+    <span>Tu competidor sí está invirtiendo en datos</span><span class="sep">—</span>
+    <span>Las agencias cobran horas. Nosotros generamos resultados</span><span class="sep">—</span>
+    <span>El status quo es tu mayor enemigo</span><span class="sep">—</span>
+    <span>Crece o muere</span><span class="sep">—</span>
+    <span>ROI o no hay deal</span><span class="sep">—</span>
+    <span>Los datos no mienten, los informes sí</span><span class="sep">—</span>
+  </div>
+</div>
+
+<!-- ══════════ CONTRASTE INTERACTIVO ══════════ -->
+<section class="section contrast-section" id="contraste">
+  <div class="section-header">
+    <div>
+      <div class="section-num">01 — El problema</div>
+      <h2 class="section-h2 rv">
+        Las agencias<br>
+        <span class="light">cobran por horas.</span><br>
+        Nosotros,<br>
+        <span class="light">por resultados.</span>
+      </h2>
+    </div>
+    <p class="section-subtitle rv" style="transition-delay:.1s">
+      El modelo de agencia tradicional tiene un conflicto de intereses estructural.
+      Pasa el ratón por cada punto y ve la diferencia en tiempo real.
+    </p>
+  </div>
+
+  <div class="rv">
+    <div class="contrast-header-row">
+      <div class="contrast-header-cell">
+        <span class="dot" style="background:#2E2F4A;"></span>
+        La agencia tradicional
+      </div>
+      <div class="contrast-header-cell">
+        <span class="dot" style="background:var(--blue);"></span>
+        Axia & Co — Growth Partner
+      </div>
+    </div>
+
+    <div id="contrast-rows">
+      <div class="contrast-row" data-index="0">
+        <div class="contrast-cell bad">
+          <svg class="contrast-cell-icon" viewBox="0 0 20 20" fill="none"><path d="M5 5l10 10M15 5L5 15" stroke="#2E2F4A" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <span class="contrast-cell-text">Te venden servicios sueltos. Lo que pase con tu negocio no es su problema.</span>
+        </div>
+        <div class="contrast-cell good">
+          <svg class="contrast-cell-icon" viewBox="0 0 20 20" fill="none"><path d="M4 10l4.5 4.5L16 5" stroke="var(--blue)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="contrast-cell-text">Nos integramos en tu negocio. Tu crecimiento es nuestra única misión.</span>
+        </div>
+      </div>
+      <div class="contrast-row" data-index="1">
+        <div class="contrast-cell bad">
+          <svg class="contrast-cell-icon" viewBox="0 0 20 20" fill="none"><path d="M5 5l10 10M15 5L5 15" stroke="#2E2F4A" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <span class="contrast-cell-text">Decks bonitos y métricas de vanidad que no mueven tu cuenta bancaria.</span>
+        </div>
+        <div class="contrast-cell good">
+          <svg class="contrast-cell-icon" viewBox="0 0 20 20" fill="none"><path d="M4 10l4.5 4.5L16 5" stroke="var(--blue)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="contrast-cell-text">KPIs reales: facturación, CAC, LTV. Solo lo que impacta en tus resultados.</span>
+        </div>
+      </div>
+      <div class="contrast-row" data-index="2">
+        <div class="contrast-cell bad">
+          <svg class="contrast-cell-icon" viewBox="0 0 20 20" fill="none"><path d="M5 5l10 10M15 5L5 15" stroke="#2E2F4A" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <span class="contrast-cell-text">Equipos rotativos que nunca entienden tu negocio ni tu cliente.</span>
+        </div>
+        <div class="contrast-cell good">
+          <svg class="contrast-cell-icon" viewBox="0 0 20 20" fill="none"><path d="M4 10l4.5 4.5L16 5" stroke="var(--blue)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="contrast-cell-text">Equipo senior dedicado que conoce tu sector, tu cliente y tus márgenes.</span>
+        </div>
+      </div>
+      <div class="contrast-row" data-index="3">
+        <div class="contrast-cell bad">
+          <svg class="contrast-cell-icon" viewBox="0 0 20 20" fill="none"><path d="M5 5l10 10M15 5L5 15" stroke="#2E2F4A" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <span class="contrast-cell-text">Contratos anuales con letra pequeña. Difícil entrar, imposible salir.</span>
+        </div>
+        <div class="contrast-cell good">
+          <svg class="contrast-cell-icon" viewBox="0 0 20 20" fill="none"><path d="M4 10l4.5 4.5L16 5" stroke="var(--blue)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="contrast-cell-text">Compromisos trimestrales. Si no generamos valor, no tiene sentido seguir.</span>
+        </div>
+      </div>
+      <div class="contrast-row" data-index="4">
+        <div class="contrast-cell bad">
+          <svg class="contrast-cell-icon" viewBox="0 0 20 20" fill="none"><path d="M5 5l10 10M15 5L5 15" stroke="#2E2F4A" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <span class="contrast-cell-text">Creatividad sin estrategia. Estrategia sin ejecución. Ejecución sin datos.</span>
+        </div>
+        <div class="contrast-cell good">
+          <svg class="contrast-cell-icon" viewBox="0 0 20 20" fill="none"><path d="M4 10l4.5 4.5L16 5" stroke="var(--blue)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="contrast-cell-text">Diagnóstico → Estrategia → Ejecución → Optimización. El ciclo que no para.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ COMPARATIVA ══════════ -->
+<section class="section compare-section" id="comparativa">
+  <div class="section-header">
+    <div>
+      <div class="section-num rv">02 — Comparativa</div>
+      <h2 class="section-h2 rv">
+        Crecimiento<br>
+        <span class="light">con Axia</span><br>
+        vs el resto.
+      </h2>
+    </div>
+    <p class="section-subtitle rv" style="transition-delay:.1s">
+      No es opinión. Son las cinco dimensiones que determinan si un partner de crecimiento
+      realmente mueve tu negocio — o solo tu presupuesto.
+    </p>
+  </div>
+
+  <!-- Scores globales -->
+  <div class="compare-header rv" style="transition-delay:.15s">
+    <div class="compare-side agency">
+      <div class="compare-entity">Agencia Tradicional</div>
+      <div class="compare-big-score" id="score-agency">0</div>
+      <div class="compare-score-sub">puntos sobre 100</div>
+    </div>
+    <div class="compare-vs-wrap">
+      <div class="compare-vs">VS</div>
+    </div>
+    <div class="compare-side axia">
+      <div class="compare-entity">Axia & Co</div>
+      <div class="compare-big-score" id="score-axia">0</div>
+      <div class="compare-score-sub">puntos sobre 100</div>
+    </div>
+  </div>
+
+  <!-- Barras face-off -->
+  <div class="compare-bars rv" style="transition-delay:.2s" id="compare-bars">
+
+    <div class="compare-bar-row"
+         data-agency="30" data-axia="93">
+      <div class="cbc-agency">
+        <div class="bar-track"><div class="bar-fill"></div></div>
+        <span class="bar-pct">30</span>
+      </div>
+      <div class="compare-metric-label">Resultados<br>económicos</div>
+      <div class="cbc-axia">
+        <div class="bar-track"><div class="bar-fill"></div></div>
+        <span class="bar-pct">93</span>
+      </div>
+    </div>
+
+    <div class="compare-bar-row"
+         data-agency="22" data-axia="96">
+      <div class="cbc-agency">
+        <div class="bar-track"><div class="bar-fill"></div></div>
+        <span class="bar-pct">22</span>
+      </div>
+      <div class="compare-metric-label">Cercanía</div>
+      <div class="cbc-axia">
+        <div class="bar-track"><div class="bar-fill"></div></div>
+        <span class="bar-pct">96</span>
+      </div>
+    </div>
+
+    <div class="compare-bar-row"
+         data-agency="28" data-axia="94">
+      <div class="cbc-agency">
+        <div class="bar-track"><div class="bar-fill"></div></div>
+        <span class="bar-pct">28</span>
+      </div>
+      <div class="compare-metric-label">Personalización</div>
+      <div class="cbc-axia">
+        <div class="bar-track"><div class="bar-fill"></div></div>
+        <span class="bar-pct">94</span>
+      </div>
+    </div>
+
+    <div class="compare-bar-row"
+         data-agency="18" data-axia="91">
+      <div class="cbc-agency">
+        <div class="bar-track"><div class="bar-fill"></div></div>
+        <span class="bar-pct">18</span>
+      </div>
+      <div class="compare-metric-label">Adaptabilidad</div>
+      <div class="cbc-axia">
+        <div class="bar-track"><div class="bar-fill"></div></div>
+        <span class="bar-pct">91</span>
+      </div>
+    </div>
+
+    <div class="compare-bar-row"
+         data-agency="12" data-axia="97">
+      <div class="cbc-agency">
+        <div class="bar-track"><div class="bar-fill"></div></div>
+        <span class="bar-pct">12</span>
+      </div>
+      <div class="compare-metric-label">Innovación</div>
+      <div class="cbc-axia">
+        <div class="bar-track"><div class="bar-fill"></div></div>
+        <span class="bar-pct">97</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════ SERVICIOS ══════════ -->
+<section class="section" id="servicios">
+  <div class="section-header">
+    <div>
+      <div class="section-num">03 — Soluciones de impacto</div>
+      <h2 class="section-h2 rv">
+        Hacemos muy bien<br>
+        <span class="light">lo que mueve</span><br>
+        el negocio.
+      </h2>
+    </div>
+    <p class="section-subtitle rv" style="transition-delay:.1s">
+      No hacemos todo para todos. Cada servicio está diseñado para una sola cosa: crecer.
+    </p>
+  </div>
+
+  <ul class="services-list">
+
+    <li class="service-item rv">
+      <span class="service-num">01</span>
+      <span class="service-name">Clones<br>de IA</span>
+      <div>
+        <p class="service-desc">Creamos tu versión digital. Nos desplazamos a grabar el contenido contigo: voz, imagen y personalidad. Después entrenamos un clon de IA que habla como tú, responde como tú y escala tu presencia sin que estés presente.</p>
+        <div class="service-pills">
+          <span class="service-pill">Grabación in-situ</span>
+          <span class="service-pill">Avatar IA personalizado</span>
+          <span class="service-pill">Contenido a escala</span>
+          <span class="service-pill">Atención automatizada</span>
+        </div>
+      </div>
+      <span class="service-tag">Innovación IA</span>
+    </li>
+
+    <li class="service-item rv" style="transition-delay:.06s">
+      <span class="service-num">02</span>
+      <span class="service-name">Desarrollo<br>Web</span>
+      <div>
+        <p class="service-desc">Tu web no es un escaparate: es tu comercial 24/7. Diseñamos y desarrollamos en WordPress o en código a medida según tus necesidades reales. Cada página construida con una obsesión: convertir visitas en clientes.</p>
+        <div class="service-pills">
+          <span class="service-pill">WordPress</span>
+          <span class="service-pill">Código a medida</span>
+          <span class="service-pill">CRO</span>
+          <span class="service-pill">A/B Testing</span>
+        </div>
+      </div>
+      <span class="service-tag">Conversión</span>
+    </li>
+
+    <li class="service-item rv" style="transition-delay:.12s">
+      <span class="service-num">03</span>
+      <span class="service-name">RRSS<br>Estratégicas</span>
+      <div>
+        <p class="service-desc">Publicar por publicar es quemar tiempo y dinero. Construimos presencia digital con propósito: posicionamiento de marca, comunidad real y contenido que atrae a tu cliente ideal — cada post responde a una estrategia.</p>
+        <div class="service-pills">
+          <span class="service-pill">Estrategia de contenido</span>
+          <span class="service-pill">Producción</span>
+          <span class="service-pill">Métricas reales</span>
+        </div>
+      </div>
+      <span class="service-tag">Comunidad</span>
+    </li>
+
+    <li class="service-item rv" style="transition-delay:.18s">
+      <span class="service-num">04</span>
+      <span class="service-name">Ads<br>& ROI</span>
+      <div>
+        <p class="service-desc">Cada euro debe volver multiplicado. Gestionamos Meta, Google y LinkedIn con enfoque data-driven: testamos, medimos y escalamos solo lo que funciona. Sin presupuesto quemado, sin excusas.</p>
+        <div class="service-pills">
+          <span class="service-pill">Meta Ads</span>
+          <span class="service-pill">Google Ads</span>
+          <span class="service-pill">LinkedIn Ads</span>
+          <span class="service-pill">Tracking & atribución</span>
+        </div>
+      </div>
+      <span class="service-tag">Performance</span>
+    </li>
+
+    <li class="service-item rv" style="transition-delay:.24s">
+      <span class="service-num">05</span>
+      <span class="service-name">Estrategia<br>de Crecimiento</span>
+      <div>
+        <p class="service-desc">El servicio que lo conecta todo. Analizamos tu negocio en profundidad, identificamos las palancas reales y diseñamos un plan de acción con prioridades claras. Sin teoría: solo lo que va a mover el marcador en 90 días.</p>
+        <div class="service-pills">
+          <span class="service-pill">Diagnóstico completo</span>
+          <span class="service-pill">Hoja de ruta 90 días</span>
+          <span class="service-pill">Seguimiento KPIs</span>
+        </div>
+      </div>
+      <span class="service-tag">Estrategia</span>
+    </li>
+
+  </ul>
+</section>
+
+<!-- ══════════ SOBRE NOSOTROS ══════════ -->
+<section class="section about-section" id="nosotros">
+  <div class="section-header">
+    <div>
+      <div class="section-num">04 — Sobre nosotros</div>
+      <h2 class="section-h2 rv">
+        No nacimos<br>
+        <span class="light">en una agencia.</span>
+      </h2>
+    </div>
+    <p class="section-subtitle rv" style="transition-delay:.1s">
+      Nacimos en un ecosistema donde el crecimiento, la experimentación
+      y los datos no son herramientas — son la cultura.
+    </p>
+  </div>
+
+  <div class="about-layout">
+    <div class="rv">
+      <p class="about-manifesto">
+        Somos el equipo que<br>
+        <span class="accent">odiaba el modelo</span><br>
+        de agencia y decidió<br>
+        romperlo.
+      </p>
+      <div class="about-body">
+        <p>Axia & Co nació de una convicción simple: el modelo de agencia tradicional está roto. Cobra por horas, entrega servicios desconectados y se desentiende de los resultados reales. Nosotros decidimos construir algo diferente.</p>
+        <p>Somos un equipo de estrategas, diseñadores, tecnólogos y especialistas en datos formados en el ecosistema de TeamLabs — donde la cultura de experimentación y el pensamiento disruptivo no son un claim, son la forma de trabajar todos los días.</p>
+        <p>Trabajamos como Growth Partners: nos integramos en tu negocio, entendemos tu contexto real y ejecutamos las palancas que generan impacto medible. Sin excusas, sin métricas de vanidad, sin decks que no llevan a ningún sitio.</p>
+      </div>
+
+      <ul class="about-values">
+        <li class="about-value">
+          <span class="about-value-num">01</span>
+          <div class="about-value-text">
+            <strong>Datos antes que opiniones</strong>
+            <span>Cada decisión que tomamos está respaldada por datos reales. La intuición es un punto de partida, nunca una conclusión.</span>
+          </div>
+        </li>
+        <li class="about-value">
+          <span class="about-value-num">02</span>
+          <div class="about-value-text">
+            <strong>Resultados o no hay deal</strong>
+            <span>No facturamos por presentar trabajo. Facturamos cuando ese trabajo genera impacto real en tu negocio.</span>
+          </div>
+        </li>
+        <li class="about-value">
+          <span class="about-value-num">03</span>
+          <div class="about-value-text">
+            <strong>Honestidad por encima de todo</strong>
+            <span>Si algo no va a funcionar, te lo decimos antes de empezar. Preferimos perder un cliente que prometer lo que no podemos cumplir.</span>
+          </div>
+        </li>
+      </ul>
+
+      <div class="about-teamlabs">
+        <div class="about-teamlabs-label">Nacidos en TeamLabs</div>
+        <p>TeamLabs es un ecosistema de innovación donde equipos reales construyen negocios reales. Esa es nuestra escuela, nuestra red y nuestra forma de entender el emprendimiento: con piel en el juego, no desde la barrera.</p>
+      </div>
+    </div>
+
+    <div class="about-right-img rv" style="transition-delay:.15s">
+      <div class="about-big-word">Axia</div>
+      <div class="about-stat-overlay">
+        <div class="about-stat-box">
+          <div class="val">+40%</div>
+          <div class="lbl">ROI medio en clientes</div>
+        </div>
+        <div class="about-stat-box">
+          <div class="val">72h</div>
+          <div class="lbl">De diagnóstico a ejecución</div>
+        </div>
+        <div class="about-stat-box">
+          <div class="val">100%</div>
+          <div class="lbl">Orientados a resultados</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ PARA QUIÉN ══════════ -->
+<section class="section for-whom-section" id="para-quien">
+  <div class="section-num">05 — Para quién</div>
+
+  <!-- Título a ancho completo -->
+  <div class="fw-title-wrap rv">
+    <div class="fw-title-left">Si tu negocio<br>tiene potencial</div>
+    <div class="fw-title-right">y te frena<br>el <span class="blue">cómo.</span></div>
+  </div>
+
+  <p class="fw-subtitle rv" style="transition-delay:.1s">
+    Selecciona los síntomas que reconoces en tu negocio ahora mismo
+  </p>
+
+  <!-- Barra de diagnóstico -->
+  <div class="diagnosis-bar rv" style="transition-delay:.15s">
+    <div class="diagnosis-counter-wrap">
+      <span class="diagnosis-count-text"><span id="symptom-count">0</span> / 6 síntomas identificados</span>
+      <div class="diagnosis-dots" id="diagnosis-dots">
+        <div class="diagnosis-dot"></div>
+        <div class="diagnosis-dot"></div>
+        <div class="diagnosis-dot"></div>
+        <div class="diagnosis-dot"></div>
+        <div class="diagnosis-dot"></div>
+        <div class="diagnosis-dot"></div>
+      </div>
+    </div>
+    <span class="diagnosis-hint">Haz clic para seleccionar</span>
+  </div>
+
+  <!-- Grid interactivo -->
+  <div class="symptoms-grid rv" style="transition-delay:.2s" id="symptoms-grid">
+
+    <div class="symptom-card" data-symptom="0">
+      <div class="symptom-card-top">
+        <span class="symptom-num">01</span>
+        <div class="symptom-check">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2.5 2.5L8 2" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="symptom-title">Tienes tráfico pero no conviertes</div>
+      <p class="symptom-desc">Visitas que llegan y se van sin dejar rastro. Tu web no está optimizada para convertir — y cada día que pasa, es dinero que pierdes.</p>
+    </div>
+
+    <div class="symptom-card" data-symptom="1">
+      <div class="symptom-card-top">
+        <span class="symptom-num">02</span>
+        <div class="symptom-check">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2.5 2.5L8 2" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="symptom-title">Dependes del boca a boca</div>
+      <p class="symptom-desc">Funciona, pero no escala. Un mes bueno, uno malo. Sin un sistema de captación digital, tu crecimiento depende del azar.</p>
+    </div>
+
+    <div class="symptom-card" data-symptom="2">
+      <div class="symptom-card-top">
+        <span class="symptom-num">03</span>
+        <div class="symptom-check">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2.5 2.5L8 2" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="symptom-title">Inviertes en marketing sin retorno claro</div>
+      <p class="symptom-desc">Has probado agencias, autónomos, campañas… y no sabes qué funcionó. El problema no es el presupuesto, es la estrategia.</p>
+    </div>
+
+    <div class="symptom-card" data-symptom="3">
+      <div class="symptom-card-top">
+        <span class="symptom-num">04</span>
+        <div class="symptom-check">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2.5 2.5L8 2" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="symptom-title">Tienes datos pero no los usas</div>
+      <p class="symptom-desc">Analytics, CRM, historiales de ventas... la información está, pero nadie la analiza para tomar decisiones reales.</p>
+    </div>
+
+    <div class="symptom-card" data-symptom="4">
+      <div class="symptom-card-top">
+        <span class="symptom-num">05</span>
+        <div class="symptom-check">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2.5 2.5L8 2" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="symptom-title">Quieres escalar pero no sabes por dónde</div>
+      <p class="symptom-desc">El negocio va bien, pero sientes que podrías ir mucho más lejos. Te falta el mapa, el equipo o la ejecución.</p>
+    </div>
+
+    <div class="symptom-card" data-symptom="5">
+      <div class="symptom-card-top">
+        <span class="symptom-num">06</span>
+        <div class="symptom-check">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2.5 2.5L8 2" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <div class="symptom-title">La IA te parece lejana o compleja</div>
+      <p class="symptom-desc">Sabes que va a cambiar tu sector, pero no sabes cómo implementarla. Te llevamos de la mano desde el primer día.</p>
+    </div>
+
+  </div>
+
+  <!-- CTA deslizante -->
+  <div class="diagnosis-cta" id="diagnosis-cta">
+    <div class="diagnosis-cta-inner">
+      <div class="dci-left">
+        <div class="dci-label">Diagnóstico detectado</div>
+        <div class="dci-text">Hemos identificado <span id="cta-count">0</span> síntomas en tu negocio. <span>Podemos ayudarte.</span></div>
+      </div>
+      <a href="#contacto" class="dci-btn">
+        Agenda tu diagnóstico gratuito
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="sectors-tags-wrap rv">
+    <div class="sectors-tags-title">Sectores en los que trabajamos</div>
+    <div class="sectors-tags">
+      <span class="sector-tag">Catering & Restauración</span>
+      <span class="sector-tag">Inmobiliaria</span>
+      <span class="sector-tag">Construcción & Reforma</span>
+      <span class="sector-tag">Clínicas & Salud</span>
+      <span class="sector-tag">Retail & E-commerce</span>
+      <span class="sector-tag">Consultoría & Servicios B2B</span>
+      <span class="sector-tag">Educación & Formación</span>
+      <span class="sector-tag">Hostelería & Turismo</span>
+      <span class="sector-tag">Tecnología & Startups</span>
+      <span class="sector-tag">¿El tuyo? →</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ BLOG ══════════ -->
+<section class="section" id="blog">
+  <div class="section-header">
+    <div>
+      <div class="section-num">06 — Hub de conocimiento</div>
+      <h2 class="section-h2 rv">
+        Lo que las agencias<br>
+        <span class="light">nunca</span><br>
+        te darán.
+      </h2>
+    </div>
+    <p class="section-subtitle rv" style="transition-delay:.1s">
+      Casos reales, tácticas que estamos ejecutando ahora mismo y la mentalidad
+      que separa a los negocios que escalan de los que sobreviven.
+    </p>
+  </div>
+
+  <div class="blog-grid rv">
+    <article class="blog-card featured">
+      <div class="blog-img-wrap">
+        <img class="blog-img" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&q=80&auto=format&fit=crop" alt="Estrategia de crecimiento digital para pymes" loading="lazy" width="900" height="506" />
+      </div>
+      <div class="blog-featured-bg"></div>
+      <div style="position:relative;z-index:1;">
+        <div class="blog-cat">Estrategia · 8 min</div>
+        <h3 class="blog-title">Cómo escalar tu facturación un 20% sin quemar tu presupuesto en anuncios</h3>
+        <p class="blog-excerpt">Las 4 palancas de crecimiento que el 90% de los negocios ignora. Análisis basado en datos reales de clientes en sectores tradicionales.</p>
+        <div class="blog-meta">
+          <span class="blog-read">Artículo destacado</span>
+          <a href="blog/escalar-facturacion.html" class="blog-link">Leer <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5 2l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+    </article>
+    <article class="blog-card">
+      <div class="blog-img-wrap">
+        <img class="blog-img" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=700&q=80&auto=format&fit=crop" alt="Generación de leads para agencias inmobiliarias" loading="lazy" width="700" height="394" />
+      </div>
+      <div class="blog-cat" style="margin-top:1.5rem;">Caso de estudio · 12 min</div>
+      <h3 class="blog-title">De 0 a 80 leads mensuales en inmobiliaria: el sistema exacto que usamos</h3>
+      <p class="blog-excerpt">Desglose completo de la estrategia implementada en 90 días: canales, presupuesto y resultados reales.</p>
+      <div class="blog-meta">
+        <span class="blog-read">12 min lectura</span>
+        <a href="blog/leads-inmobiliaria.html" class="blog-link">Leer <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5 2l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </article>
+    <article class="blog-card">
+      <div class="blog-img-wrap">
+        <img class="blog-img" src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=700&q=80&auto=format&fit=crop" alt="Inteligencia artificial clon de IA para empresas" loading="lazy" width="700" height="394" />
+      </div>
+      <div class="blog-cat" style="margin-top:1.5rem;">IA Aplicada · 6 min</div>
+      <h3 class="blog-title">Cómo un clon de IA multiplicó por 3 la generación de contenido de una pyme</h3>
+      <p class="blog-excerpt">Caso real: grabamos una tarde con el CEO y ahora su versión digital genera contenido todos los días.</p>
+      <div class="blog-meta">
+        <span class="blog-read">6 min lectura</span>
+        <a href="blog/clon-ia-pyme.html" class="blog-link">Leer <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5 2l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ══════════ FAQ ══════════ -->
+<section class="section faq-section" id="faq">
+  <div class="faq-layout">
+    <div class="faq-left">
+      <div class="section-num">07 — FAQ</div>
+      <h2 class="section-h2 rv" style="font-size:clamp(2rem,3.5vw,3.2rem);">
+        Respuestas<br><span class="light">sin</span><br>rodeos.
+      </h2>
+    </div>
+    <ul class="faq-list">
+      <li class="faq-item rv">
+        <button class="faq-q">¿Qué diferencia hay entre un Growth Partner y una agencia?<span class="faq-q-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Una agencia entrega un servicio. Un Growth Partner se implica como si el negocio fuera suyo. No facturamos por horas ni campañas: nos alineamos con tus objetivos y medimos nuestro éxito con tus resultados. Esto cambia completamente la forma de trabajar y el nivel de compromiso.</div></div>
+      </li>
+      <li class="faq-item rv" style="transition-delay:.06s">
+        <button class="faq-q">¿Cuánto tiempo tarda en verse resultados?<span class="faq-q-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">En campañas de pago los primeros datos llegan en 2–3 semanas. En contenido y SEO el horizonte realista es 3–6 meses. Lo que garantizamos desde el primer mes es transparencia total: sabrás exactamente qué está pasando y qué vamos a hacer al respecto.</div></div>
+      </li>
+      <li class="faq-item rv" style="transition-delay:.12s">
+        <button class="faq-q">¿Cómo funciona el servicio de clones de IA?<span class="faq-q-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Nos desplazamos hasta donde estés, grabamos una sesión contigo — voz, imagen, forma de hablar y argumentarios. Con ese material entrenamos un clon de IA personalizado que puede generar vídeos, responder preguntas o atender leads de forma automatizada, manteniendo tu personalidad y tu mensaje.</div></div>
+      </li>
+      <li class="faq-item rv" style="transition-delay:.18s">
+        <button class="faq-q">¿Hacéis webs en WordPress o en código a medida?<span class="faq-q-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Ambas opciones. WordPress para proyectos donde la flexibilidad y la gestión autónoma son prioridad. Código a medida cuando necesitas máximo rendimiento, diferenciación visual o integraciones específicas. La elección depende de tus objetivos, no de nuestra preferencia técnica.</div></div>
+      </li>
+      <li class="faq-item rv" style="transition-delay:.24s">
+        <button class="faq-q">¿Hay permanencia mínima?<span class="faq-q-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Compromisos trimestrales. El crecimiento real necesita tiempo. Pero si en tres meses no generamos valor demostrable, lo primero lo decimos nosotros — antes de que lo hagas tú.</div></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ══════════ CONTACTO ══════════ -->
+<section class="section" id="contacto">
+  <div class="section-num" style="margin-bottom:4rem;">08 — Sesión de diagnóstico estratégico</div>
+  <div class="contact-layout">
+    <div class="contact-left">
+      <div class="big-text rv">
+        45 minutos<br>
+        <span class="light">que pueden</span><br>
+        cambiar<br>
+        <span class="blue">el rumbo.</span>
+      </div>
+      <ul class="contact-perks rv" style="transition-delay:.1s">
+        <li class="contact-perk"><span class="num">01</span>Diagnóstico honesto de tu situación actual</li>
+        <li class="contact-perk"><span class="num">02</span>3 acciones concretas que puedes implementar ya</li>
+        <li class="contact-perk"><span class="num">03</span>Sin compromiso, sin letra pequeña, sin ventas</li>
+      </ul>
+      <p class="contact-note rv" style="transition-delay:.2s">Máximo 4 sesiones por semana — plazas limitadas</p>
+    </div>
+    <div class="rv" style="transition-delay:.15s">
+      <form id="contact-form" class="form" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label class="form-label">Nombre</label>
+            <input class="form-input" type="text" name="nombre" placeholder="Tu nombre" required />
+          </div>
+          <div class="form-field">
+            <label class="form-label">Empresa</label>
+            <input class="form-input" type="text" name="empresa" placeholder="Tu empresa" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label class="form-label">Email</label>
+          <input class="form-input" type="email" name="email" placeholder="tu@empresa.com" required />
+        </div>
+        <div class="form-field">
+          <label class="form-label">¿A qué sector perteneces?</label>
+          <input class="form-input" type="text" name="sector" placeholder="Ej: Catering, inmobiliaria, clínica, e-commerce..." />
+        </div>
+        <div class="form-field">
+          <label class="form-label">¿Cuál es tu mayor reto de crecimiento?</label>
+          <textarea class="form-textarea" name="reto" rows="3" placeholder="Ej: Tengo tráfico pero no convierto, quiero escalar pero no sé por dónde..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">
+          <span>Quiero mi sesión de diagnóstico</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="form-disclaimer">Sin spam. Sin compromiso. Solo valor real.</p>
+      </form>
+      <div class="form-success" id="form-success">
+        <div class="form-success-icon">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10l4 4 8-8" stroke="var(--blue2)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h4>Solicitud recibida</h4>
+        <p>Te contactamos en menos de 24h para confirmar tu sesión.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo"><img src="logo.png" alt="Axia & Co" /></div>
+      <p class="footer-tagline">Growth Partner para negocios que quieren crecer de verdad. Nacidos en TeamLabs. Orientados a resultados.</p>
+      <div class="footer-socials">
+        <a href="#" class="footer-social" aria-label="LinkedIn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="#" class="footer-social" aria-label="Instagram">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="#" class="footer-social" aria-label="Twitter/X">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Servicios</div>
+      <ul class="footer-links">
+        <li><a href="#servicios">Clones de IA</a></li>
+        <li><a href="#servicios">Desarrollo Web</a></li>
+        <li><a href="#servicios">RRSS Estratégicas</a></li>
+        <li><a href="#servicios">Ads & ROI</a></li>
+        <li><a href="#servicios">Estrategia de Crecimiento</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Empresa</div>
+      <ul class="footer-links">
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="mailto:hola@axia.co">hola@axia.co</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Legal</div>
+      <ul class="footer-links">
+        <li><a href="#">Privacidad</a></li>
+        <li><a href="#">Cookies</a></li>
+        <li><a href="#">Aviso legal</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2026 Axia & Co. Todos los derechos reservados.</p>
+    <p class="footer-claim">No seguimos reglas, las reinventamos.</p>
+  </div>
+</footer>
+
+<script>
+/* ── Nav scroll ── */
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('stuck', window.scrollY > 80);
+}, { passive: true });
+
+/* ── FAQ Accordion ── */
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+
+/* ── Contrast rows: hover highlight ── */
+document.querySelectorAll('.contrast-row').forEach(row => {
+  row.addEventListener('mouseenter', () => {
+    document.querySelectorAll('.contrast-row').forEach(r => {
+      r.style.opacity = r === row ? '1' : '.35';
+    });
+  });
+  row.addEventListener('mouseleave', () => {
+    document.querySelectorAll('.contrast-row').forEach(r => {
+      r.style.opacity = '1';
+    });
+  });
+});
+
+/* ── Form ── */
+document.getElementById('contact-form').addEventListener('submit', e => {
+  e.preventDefault();
+  document.getElementById('contact-form').style.display = 'none';
+  document.getElementById('form-success').classList.add('show');
+});
+
+/* ── Comparativa animada ── */
+(function() {
+  const barsSection = document.getElementById('compare-bars');
+  if (!barsSection) return;
+
+  function animateScore(el, target, duration) {
+    const start = performance.now();
+    function tick(now) {
+      const t = Math.min((now - start) / duration, 1);
+      const ease = t < .5 ? 2*t*t : -1+(4-2*t)*t;
+      el.textContent = Math.round(ease * target);
+      if (t < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  let fired = false;
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting && !fired) {
+        fired = true;
+        observer.disconnect();
+
+        /* Animar scores globales */
+        animateScore(document.getElementById('score-agency'), 26, 1400);
+        animateScore(document.getElementById('score-axia'),   94, 1400);
+
+        /* Animar cada fila de barras */
+        document.querySelectorAll('.compare-bar-row').forEach((row, i) => {
+          const agencyVal = parseInt(row.dataset.agency);
+          const axiaVal   = parseInt(row.dataset.axia);
+
+          /* Calcula el ancho máximo disponible (track real) */
+          setTimeout(() => {
+            const track = row.querySelector('.cbc-agency .bar-track');
+            const maxW  = track.offsetWidth;
+            row.style.setProperty('--agency-w', (maxW * agencyVal / 100) + 'px');
+            row.style.setProperty('--axia-w',   (maxW * axiaVal   / 100) + 'px');
+            row.classList.add('animated');
+          }, i * 120);
+        });
+      }
+    });
+  }, { threshold: 0.3 });
+
+  observer.observe(barsSection);
+})();
+
+/* ── Síntomas interactivos ── */
+(function() {
+  const cards    = document.querySelectorAll('.symptom-card');
+  const countEl  = document.getElementById('symptom-count');
+  const ctaEl    = document.getElementById('diagnosis-cta');
+  const ctaCount = document.getElementById('cta-count');
+  const dots     = document.querySelectorAll('.diagnosis-dot');
+  let selected   = 0;
+
+  cards.forEach(card => {
+    card.addEventListener('click', () => {
+      const wasSelected = card.classList.contains('selected');
+      card.classList.toggle('selected');
+      selected = wasSelected ? selected - 1 : selected + 1;
+
+      countEl.textContent = selected;
+      ctaCount.textContent = selected;
+
+      dots.forEach((dot, i) => dot.classList.toggle('active', i < selected));
+
+      if (selected >= 2) {
+        ctaEl.classList.add('show');
+      } else {
+        ctaEl.classList.remove('show');
+      }
+    });
+  });
+})();
+
+/* ── Scroll Reveal ── */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
